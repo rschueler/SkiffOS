@@ -32,7 +32,8 @@ BR2_LINUX_KERNEL_CUSTOM_TARBALL=y
 # rpi-6.18.y
 # BR2_LINUX_KERNEL_CUSTOM_TARBALL_LOCATION="$(call github,raspberrypi,linux,aeadd6ed6be07f1350627dcd0fb14393f5abde56)/linux-rpi-6.18.58-r1.tar.gz"
 # BR2_LINUX_KERNEL_CUSTOM_TARBALL_LOCATION="$(call github,raspberrypi,linux,a40f735325391b1705161b07f36ed45e1bf04521)/linux-rpi-6.18.64-r1.tar.gz"
-BR2_LINUX_KERNEL_CUSTOM_TARBALL_LOCATION="$(call github,raspberrypi,linux,adf70b746a0a23b8fc73b260aaa5e2ad7cfdaa5b)/linux-rpi-6.18.65-r1.tar.gz"
+# BR2_LINUX_KERNEL_CUSTOM_TARBALL_LOCATION="$(call github,raspberrypi,linux,adf70b746a0a23b8fc73b260aaa5e2ad7cfdaa5b)/linux-rpi-6.18.65-r1.tar.gz"
+BR2_LINUX_KERNEL_CUSTOM_TARBALL_LOCATION="$(call github,raspberrypi,linux,53219d8b4ab8cbcb1b125579c1b5d83c3dab7d0b)/linux-rpi-6.18.67-r1.tar.gz"
 BR2_PACKAGE_HOST_LINUX_HEADERS_CUSTOM_6_18=y
 
 BR2_KERNEL_HEADERS_AS_KERNEL=y
